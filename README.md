@@ -1,6 +1,6 @@
 # ⚠️ The project is temporarily paused.
 
-*just currently focused on my school exams, feel free to fork and PR!*
+*just currently focused on my school exams, feel free to fork!*
 
 # RUCTiX
 
